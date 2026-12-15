@@ -29,6 +29,15 @@ studying dashboards, playing music, or reading.
 
 ---
 
+### Featured Projects
+
+- **[Kurio](https://github.com/pulpor/kurio)** — NFT marketplace platform to explore, discover and collect digital art, with collections, authentication and purchase flows. React · TypeScript · E2E tests · Lighthouse
+- **[Chief](https://github.com/pulpor/Chief)** — Recipe and drinks app built with React and TypeScript.
+- **[Educational RPG System](https://github.com/pulpor/RPG)** — Gamified learning system with AI: students submit activities, earn XP, levels and achievements, with automatic correction via the Gemini API.
+- **[GymBuddy AI](https://github.com/pulpor/gymbuddy-ai)** — Personalized workout creation and tracking powered by Gemini AI.
+
+---
+
 ### My Technological Arsenal<br><br>
 
 <p align="center">
@@ -59,7 +68,7 @@ studying dashboards, playing music, or reading.
 Legend says that a good coffee and a good idea can change the world. Want to exchange ideas or build something together?
 
 <div align="center"> 
-  <a href="https://portfolio-pulpor.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfólio-🌐-BF6E3F?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://pulpor-portfolio.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfólio-🌐-BF6E3F?style=for-the-badge" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/pulpor" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:pulppor@gmail.com?subject=Bora%20fazer%20um%20projeto%20juntos?"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://wa.me/43996916620" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
